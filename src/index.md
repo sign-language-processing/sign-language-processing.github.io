@@ -23,6 +23,8 @@ abstract: |
 <p style="text-align: center;overflow:visible">
 <iframe src="https://rylo.com/sign/translate/?embed=&spl=en&sil=ase&text=Hello%20world!" allow="camera;microphone" title="Rylo sign language translation demo"></iframe>
 Try <a href="https://rylo.com/sign/translate/">sign translate</a> to experience state-of-the art-sign language translation technology.
+<br>
+Tools: <a href="signmaker/">SignMaker</a> · <a href="lessons-in-signwriting/">Lessons in SignWriting</a>
 </p>
 ```
 
@@ -340,7 +342,7 @@ We split the graph into two:
 <div class="tasks">
     <span style="font-weight: bold;">Language Agnostic Tasks</span>
     <span style="font-weight: bold;float:right">Language Specific Tasks</span>
-    <img src="assets/tasks/tasks.svg" alt="Sign language tasks graph" />
+    <img src="assets/tasks/tasks.svg" alt="Sign language tasks graph" width="1000" height="500" />
 </div>
 ```
 

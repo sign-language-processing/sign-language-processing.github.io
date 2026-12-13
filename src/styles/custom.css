@@ -59,13 +59,18 @@ h1, h2, h3, h4, h5, h6, .rylo-navbar-title {
 }
 
 .rylo-navbar-title {
-    color: var(--rylo-dark);
+    margin: 0;
     font-weight: 600;
     font-size: 1.05rem;
+    line-height: inherit;
+}
+
+.rylo-navbar-title a {
+    color: var(--rylo-dark);
     text-decoration: none;
 }
 
-.rylo-navbar-title:hover {
+.rylo-navbar-title a:hover {
     color: var(--rylo-orange-shade);
 }
 
@@ -110,6 +115,7 @@ p {
 
 #formats-table img {
     width: initial !important;
+    height: auto;
 }
 
 #formats-table img[src*=".gif"] {
@@ -134,6 +140,7 @@ p {
 .tasks img {
     margin-top: 0.3em;
     max-width: 100%;
+    height: auto;
 }
 
 iframe {
