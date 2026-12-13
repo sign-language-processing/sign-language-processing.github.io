@@ -13,12 +13,12 @@ console.log(`<?xml version="1.0" encoding="UTF-8"?>
 </url>
 
 <url>
-  <loc>https://rylo.com/sign/research/signmaker</loc>
+  <loc>https://rylo.com/sign/research/signmaker/</loc>
   <lastmod>${date}</lastmod>
 </url>
 
 <url>
-  <loc>https://rylo.com/sign/research/lessons-in-signwriting</loc>
+  <loc>https://rylo.com/sign/research/lessons-in-signwriting/</loc>
   <lastmod>${date}</lastmod>
 </url>
 

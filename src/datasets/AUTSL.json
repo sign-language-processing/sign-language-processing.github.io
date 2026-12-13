@@ -3,7 +3,7 @@
     "name": "AUTSL",
     "year": 2020,
     "publication": "dataset:sincan2020autsl",
-    "url": "http://chalearnlap.cvc.uab.es/dataset/40/description/"
+    "url": "https://chalearnlap.cvc.uab.es/dataset/40/description/"
   },
   "features": [
     "video:RGBD",
